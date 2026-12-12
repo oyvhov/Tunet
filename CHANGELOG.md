@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.2.0] — 2026-12-13
+
+### Added
+
+- Choose Arabic in Settings → General. Thanks to @A-AL-ANAZI for the translation (#318). The dashboard layout remains left to right.
+
+### Fixed
+
+- Updated the WebSocket library to fix a memory exhaustion vulnerability (#317).
+
 ## [2.1.0] — 2026-11-10
 
 ### Added

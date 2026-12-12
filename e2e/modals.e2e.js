@@ -714,7 +714,7 @@ test.describe('Modal Interactions', () => {
     const modal = await openSystemModal(page);
     const radiusAtRest = await modal.evaluate((el) => getComputedStyle(el).borderTopLeftRadius);
 
-    await page.keyboard.press('Shift');
+    await page.keyboard.press('Tab');
     const focused = await modal.evaluate((el) => {
       el.focus();
       const style = getComputedStyle(el);
@@ -811,7 +811,11 @@ test.describe('Modal Interactions', () => {
 
     await modal.getByRole('button', { name: 'General', exact: true }).click();
 
-    await expect(modal.locator('text=Language').first()).toBeVisible();
+    await modal.getByText('English', { exact: true }).click();
+    await page.getByRole('option', { name: 'Arabic', exact: true }).click();
+    await expect(modal.getByText('اللغة', { exact: true })).toBeVisible();
+    await expect(modal.getByText('العربية', { exact: true })).toBeVisible();
+    await expect.poll(() => page.evaluate(() => localStorage.getItem('tunet_language'))).toBe('ar');
   });
 
   test('shrinks the dashboard beside the appearance panel', async ({ page }) => {

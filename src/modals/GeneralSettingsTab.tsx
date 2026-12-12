@@ -5,6 +5,7 @@ import PinLockModal from '../components/ui/PinLockModal';
 import { SidebarAccordion, SidebarToggle } from '../components/sidebars/SidebarControls';
 import { useConfig } from '../contexts';
 import { Globe, Lock, RefreshCw } from '../icons';
+import { SUPPORTED_LANGUAGES } from '../i18n/languageUtils';
 import type { Translate } from '../types/ha';
 import { isValidPin } from '../utils';
 import type { UnitsMode } from '../utils/units';
@@ -17,7 +18,7 @@ export interface GeneralSettingsTabProps {
   setInactivityTimeout: (seconds: number) => void;
 }
 
-const LANGUAGES = ['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es', 'ar'];
+const LANGUAGES = [...SUPPORTED_LANGUAGES];
 
 const FIELD_STYLE = {
   backgroundColor: 'var(--glass-bg)',

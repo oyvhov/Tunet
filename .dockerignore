@@ -1,6 +1,9 @@
 node_modules/
 dist/
 .git
+.claude/
+test-results/
+playwright-report/
 .DS_Store
 *.log
 .env

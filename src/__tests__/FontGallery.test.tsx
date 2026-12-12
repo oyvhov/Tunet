@@ -22,7 +22,7 @@ describe('FontGallery', () => {
       .getByRole('button', { name: 'Roboto' })
       .querySelector<HTMLElement>('.sidebar-font-preview');
 
-    expect(sample?.style.fontFamily).toBe(APP_FONT_FAMILIES.Roboto);
+    expect(sample).toHaveStyle({ fontFamily: APP_FONT_FAMILIES.Roboto });
   });
 
   it('selects a font when its tile is pressed', () => {

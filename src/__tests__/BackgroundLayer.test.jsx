@@ -77,7 +77,7 @@ describe('BackgroundLayer', () => {
   it('tiles the grain instead of rasterising it at full screen', () => {
     render(<BackgroundLayer />);
 
-    expect(screen.getByTestId('background-dither').style.backgroundSize).toBe('400px');
+    expect(screen.getByTestId('background-dither')).toHaveStyle({ backgroundSize: '400px' });
   });
 
   it('shows a custom image under a dark tone and without glows', () => {

@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite';
+import { configDefaults } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 import { readFileSync, writeFileSync } from 'fs';
 import { join, resolve } from 'path';
@@ -163,6 +164,7 @@ export default defineConfig({
     },
   },
   test: {
+    exclude: [...configDefaults.exclude, '**/.claude/**'],
     environment: 'jsdom',
     globals: true,
     setupFiles: './src/__tests__/setup.js',

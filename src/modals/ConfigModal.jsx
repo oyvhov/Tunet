@@ -50,6 +50,7 @@ import {
   Trash2,
   Edit2,
 } from '../icons';
+import { SUPPORTED_LANGUAGES } from '../i18n/languageUtils';
 
 const SETTINGS_STATIC_VERSION = __APP_VERSION__;
 const SETTINGS_BACKDROP_STYLE = {
@@ -1244,20 +1245,12 @@ export default function ConfigModal({
             <ModernDropdown
               label={t('settings.language')}
               icon={Globe}
-              options={['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es', 'ar']}
+              options={[...SUPPORTED_LANGUAGES]}
               current={language}
               onChange={setLanguage}
-              map={{
-                en: t('language.en'),
-                nb: t('language.nb'),
-                nn: t('language.nn'),
-                sv: t('language.sv'),
-                de: t('language.de'),
-                zh: t('language.zh'),
-                fr: t('language.fr'),
-                es: t('language.es'),
-                ar: t('language.ar'),
-              }}
+              map={Object.fromEntries(
+                SUPPORTED_LANGUAGES.map((code) => [code, t(`language.${code}`)])
+              )}
               placeholder={t('dropdown.noneSelected')}
             />
           </div>
@@ -2253,20 +2246,12 @@ export default function ConfigModal({
                             <ModernDropdown
                               label={t('settings.language')}
                               icon={Globe}
-                              options={['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es', 'ar']}
+                              options={[...SUPPORTED_LANGUAGES]}
                               current={language}
                               onChange={setLanguage}
-                              map={{
-                                en: t('language.en'),
-                                nb: t('language.nb'),
-                                nn: t('language.nn'),
-                                sv: t('language.sv'),
-                                de: t('language.de'),
-                                zh: t('language.zh'),
-                                fr: t('language.fr'),
-                                es: t('language.es'),
-                                ar: t('language.ar'),
-                              }}
+                              map={Object.fromEntries(
+                                SUPPORTED_LANGUAGES.map((code) => [code, t(`language.${code}`)])
+                              )}
                               placeholder={t('dropdown.noneSelected')}
                             />
                           </div>

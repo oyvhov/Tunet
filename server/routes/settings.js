@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import db from '../db.js';
 import { getRateLimitKey } from '../haAuth.js';
 import {

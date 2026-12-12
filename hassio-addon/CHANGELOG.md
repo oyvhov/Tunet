@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.2.0
+
+### Added
+
+- Choose Arabic in Settings → General. Thanks to @A-AL-ANAZI for the translation (#318). The dashboard layout remains left to right.
+
+### Fixed
+
+- Updated the WebSocket library to fix a memory exhaustion vulnerability (#317).
+
 ## 2.1.0
 
 ### Added
