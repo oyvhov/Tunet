@@ -17,7 +17,7 @@ export interface GeneralSettingsTabProps {
   setInactivityTimeout: (seconds: number) => void;
 }
 
-const LANGUAGES = ['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es'];
+const LANGUAGES = ['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es', 'ar'];
 
 const FIELD_STYLE = {
   backgroundColor: 'var(--glass-bg)',

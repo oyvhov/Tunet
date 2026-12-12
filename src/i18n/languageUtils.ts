@@ -1,4 +1,4 @@
-export const SUPPORTED_LANGUAGES = ['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es'] as const;
+export const SUPPORTED_LANGUAGES = ['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es', 'ar'] as const;
 export type Language = (typeof SUPPORTED_LANGUAGES)[number];
 export const DEFAULT_LANGUAGE: Language = 'en';
 export const LEGACY_NN_MIGRATION_FLAG = 'tunet_language_migrated_to_nb';
@@ -23,5 +23,6 @@ export function getLocaleForLanguage(language: unknown): string {
   if (language === 'zh') return 'zh-CN';
   if (language === 'fr') return 'fr-FR';
   if (language === 'es') return 'es-ES';
+  if (language === 'ar') return 'ar';
   return 'en-US';
 }

@@ -1244,7 +1244,7 @@ export default function ConfigModal({
             <ModernDropdown
               label={t('settings.language')}
               icon={Globe}
-              options={['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es']}
+              options={['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es', 'ar']}
               current={language}
               onChange={setLanguage}
               map={{
@@ -1256,6 +1256,7 @@ export default function ConfigModal({
                 zh: t('language.zh'),
                 fr: t('language.fr'),
                 es: t('language.es'),
+                ar: t('language.ar'),
               }}
               placeholder={t('dropdown.noneSelected')}
             />
@@ -2252,7 +2253,7 @@ export default function ConfigModal({
                             <ModernDropdown
                               label={t('settings.language')}
                               icon={Globe}
-                              options={['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es']}
+                              options={['en', 'nb', 'nn', 'sv', 'de', 'zh', 'fr', 'es', 'ar']}
                               current={language}
                               onChange={setLanguage}
                               map={{
@@ -2264,6 +2265,7 @@ export default function ConfigModal({
                                 zh: t('language.zh'),
                                 fr: t('language.fr'),
                                 es: t('language.es'),
+                                ar: t('language.ar'),
                               }}
                               placeholder={t('dropdown.noneSelected')}
                             />

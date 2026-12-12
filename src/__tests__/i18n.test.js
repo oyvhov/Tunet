@@ -13,6 +13,7 @@ import de from '../i18n/de.json';
 import zh from '../i18n/zh.json';
 import fr from '../i18n/fr.json';
 import es from '../i18n/es.json';
+import ar from '../i18n/ar.json';
 
 const getPlaceholders = (value) => {
   const matches = String(value).match(/\{[^}]+\}/g) || [];
@@ -83,7 +84,7 @@ describe('i18n', () => {
       'fan.turnOn',
     ];
 
-    const locales = { en, nb, nn, sv, de, fr, es, zh };
+    const locales = { en, nb, nn, sv, de, fr, es, zh, ar };
     Object.entries(locales).forEach(([code, locale]) => {
       fanKeys.forEach((key) => {
         expect(locale[key], `${code}.json is missing fan key "${key}"`).toBeDefined();
@@ -99,6 +100,7 @@ describe('i18n', () => {
     expectParityWithEnglish(fr, 'fr');
     expectParityWithEnglish(es, 'es');
     expectParityWithEnglish(zh, 'zh');
+    expectParityWithEnglish(ar, 'ar');
   });
 
   it('no empty translation values', () => {
@@ -125,6 +127,9 @@ describe('i18n', () => {
     }
     for (const [key, value] of Object.entries(es)) {
       expect(value, `es.json key "${key}" is empty`).not.toBe('');
+    }
+    for (const [key, value] of Object.entries(ar)) {
+      expect(value, `ar.json key "${key}" is empty`).not.toBe('');
     }
   });
 

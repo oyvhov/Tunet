@@ -17,6 +17,7 @@ export const TRANSLATION_LOADERS: Record<Language, () => Promise<TranslationTabl
   zh: () => import('./zh.json').then((module) => module.default),
   fr: () => import('./fr.json').then((module) => module.default),
   es: () => import('./es.json').then((module) => module.default),
+  ar: () => import('./ar.json').then((module) => module.default),
 };
 
 const loadedTables = new Map<Language, TranslationTable>([[DEFAULT_LANGUAGE, en]]);
