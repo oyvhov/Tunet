@@ -79,7 +79,7 @@
     "prettier-plugin-tailwindcss": "^0.8.1",
     "rollup-plugin-visualizer": "^7.3.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "~6.0.3",
+    "typescript": "~7.0.2",
     "typescript-eslint": "^8.75.0",
     "typescript7": "npm:typescript@^7.0.2",
     "vite": "^8.4.2",
